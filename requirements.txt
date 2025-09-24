@@ -1,0 +1,10 @@
+# Multi-Image Benchmarking Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies (these are provided by safety-tooling)
+# The safety-tooling package must be installed first:
+# cd safety-tooling && uv pip install -e .
+
+# Additional dependencies for benchmarking
+pillow>=10.0.0
+asyncio-throttle>=1.0.2

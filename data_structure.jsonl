@@ -1,0 +1,18 @@
+{
+    "id": "datapoint_id",
+    "dataset_id": "dataset_id", // the dataset id is the id of the dataset that the datapoint belongs to like imagenet, coco, etc.
+    "image_count": 3,
+    "image_ids":["image_id1", "image_id2", "image_id3"],
+    "question": "question",
+    "answer": "answer",
+    "category": "category"
+}
+{
+    "id": "datapoint_id2",
+    "dataset_id": "dataset_id", // the dataset id is the id of the dataset that the datapoint belongs to like imagenet, coco, etc.
+    "image_count": 6,
+    "image_ids":["image_id1", "image_id2", "image_id3", "image_id4", "image_id5", "image_id6"],
+    "question": "question",
+    "answer": "answer",
+    "category": "category"
+}

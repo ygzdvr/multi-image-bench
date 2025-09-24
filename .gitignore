@@ -1,0 +1,6 @@
+data/
+.venv/
+safety-tooling/
+CLAUDE.md
+results/
+.env
